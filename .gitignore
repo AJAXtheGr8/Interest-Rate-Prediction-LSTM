@@ -6,6 +6,10 @@ __pycache__/
 interestRates_Utkarsh.ipynb
 interestRates_Utkarsh_copy.ipynb
 
+# Team members' individual notebook versions (excluded from repo)
+cs583 final_harshul.ipynb
+cs583 final_matthew.ipynb
+
 # Model artifacts
 *.h5
 *.keras
