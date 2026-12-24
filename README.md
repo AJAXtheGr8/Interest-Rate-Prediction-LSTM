@@ -22,8 +22,6 @@ A time-series forecasting project from **CS 583 (Machine Learning) at Stevens In
 ```
 ├── interest_rates_prediction.ipynb   # Main pipeline: preprocessing → LSTM → training → evaluation
 ├── interestRates.ipynb               # Alternate/development version of the notebook
-├── cs583 final_harshul.ipynb         # Team member's notebook version
-├── cs583 final_matthew.ipynb         # Team member's notebook version
 ├── CPI.csv                           # Consumer price index data
 ├── Commodity Prices.csv              # Commodity price indices
 ├── FEDFUNDS.csv                      # Effective federal funds rate (target)
